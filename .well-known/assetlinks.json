@@ -1,9 +1,8 @@
-
 [{
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.medbayrem2024_ui.twa",
-        "sha256_cert_fingerprints": ["98:5C:21:6C:4E:C0:4C:FD:2F:A0:31:DA:90:29:59:79:41:09:53:C2:CD:87:33:D1:FE:34:B3:51:CB:8F:8D:73"]
+        "sha256_cert_fingerprints": ["04:E3:45:9A:57:02:83:5A:2D:3D:32:EA:00:AC:E3:F4:D1:EC:3C:FE:2A:06:B5:A0:B1:ED:A2:32:F0:D1:47:2A"]
       }
     }]
